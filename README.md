@@ -1,4 +1,4 @@
-# remotify.run
+# Remotify
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,115 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-remotify.run is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://remotify.run/
+Remotify (remotify.run) publishes tools for AI agents and operators, most of them exposed as Model Context Protocol (MCP) servers: Relay, an HTTP relay that runs shell commands on a remote machine needing only curl and bash; AI Mail, email send and receive for people, code and agents; Search, a self-hosted multi-engine web search for agents; Media Transcript, YouTube caption and podcast transcript reading; Domain Discovery, domain availability over remote MCP and REST; Geo IP lookups; and Remotify Bridge, a reverse-connection library and CLI for Go. The site footer credits Online Solution (Online Solution Int Limited).
+
+**Areas:** Company · MCP · AI Agents · Email · Remote Execution · Web Search · Domains · Transcripts · Geolocation · Developer Tools
+
+## Remotify on APIs.io
+
+Everything profiled for Remotify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/remotify-run/](https://apis.io/providers/remotify-run/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Remotify Domain Discovery API](https://apis.io/apis/remotify-run/domain-discovery-api/) — REST API for checking domain availability, registration records (RDAP) and DNS. POST /v1/check returns the same result schema as the check_domains MCP tool:…
+- [Remotify AI Mail API](https://apis.io/apis/remotify-run/aimail-api/) — Email send and receive for people, code and agents. A REST API over HTTPS (e.g. {origin}/v1/messages) authenticated with the same Bearer token used by the…
+- [Remotify Relay](https://apis.io/apis/remotify-run/relay-api/) — HTTP relay that runs shell commands on a remote machine needing only curl and bash. A controller pushes commands over HTTPS and session information is…
+- [Remotify Media Transcript](https://apis.io/apis/remotify-run/media-transcript/) — Reads YouTube captions and podcast transcripts for agents over MCP; free tier at 10 requests per minute without signup, paid tier at 60 requests per minute…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Remotify Authentication](https://apis.io/security/remotify-run/remotify-run-authentication/)
+- [Remotify Domain Security](https://apis.io/security/remotify-run/remotify-run-domain-security/)
+- [Remotify Vulnerability Disclosure](https://apis.io/security/remotify-run/remotify-run-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Remotify Plans Pricing](https://apis.io/plans/remotify-run/remotify-run-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Remotify Rate Limits](https://apis.io/rate-limits/remotify-run/remotify-run-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://remotify.run/)
+
+## API Evangelist rating
+
+**Kin Score 18.9** — emerging · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 26.7 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 15.3 |
+
+**Agent readiness 28.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/remotify-run/](https://apis.io/providers/remotify-run/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Remotify: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/remotify-run/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
